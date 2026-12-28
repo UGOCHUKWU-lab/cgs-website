@@ -52,6 +52,15 @@
   #ventures .rf-tile .tx{left:14px!important;right:14px!important;bottom:14px!important}
   #ventures .rf-tile .tx > span:first-child{font-size:18px!important}
 
+  /* Partner logos: two per row */
+  #partners [style*="grid-template-columns: repeat(auto-fit"],
+  #partners [style*="grid-template-columns:repeat(auto-fit"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
+  #partners [style*="grid-template-columns"] > *{padding:14px!important;gap:8px!important;min-width:0}
+  #partners [style*="height: 120px"],#partners [style*="height:120px"]{height:72px!important}
+  #partners img{max-height:100%;object-fit:contain}
+  #partners [style*="grid-template-columns"] > * > :first-child,#partners [style*="grid-template-columns"] > * > :first-child *{font-size:20px!important}
+  #partners [style*="grid-template-columns"] > * > :last-child{font-size:12px!important;line-height:1.35!important;text-align:center}
+
   /* Footer: link groups two-up */
   footer > div:first-child{gap:32px 20px!important}
   footer > div:first-child > div:not(:first-child){flex:1 1 40%!important;min-width:0}
