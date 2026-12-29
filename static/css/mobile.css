@@ -56,6 +56,8 @@
   #partners [style*="grid-template-columns: repeat(auto-fit"],
   #partners [style*="grid-template-columns:repeat(auto-fit"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important}
   #partners [style*="grid-template-columns"] > *{padding:14px!important;gap:8px!important;min-width:0}
+  #partners [style*="grid-template-columns: repeat(auto-fit"] > :last-child:nth-child(odd),
+  #partners [style*="grid-template-columns:repeat(auto-fit"] > :last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc(50% - 6px)}
   #partners [style*="height: 120px"],#partners [style*="height:120px"]{height:72px!important}
   #partners img{max-height:100%;object-fit:contain}
   #partners [style*="grid-template-columns"] > * > :first-child,#partners [style*="grid-template-columns"] > * > :first-child *{font-size:20px!important}
