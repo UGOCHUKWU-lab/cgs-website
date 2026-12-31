@@ -1,0 +1,22 @@
+[build]
+  command = "node scripts/build.mjs"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# News is hidden for now; send old links home (temporary).
+[[redirects]]
+  from = "/news/*"
+  to = "/"
+  status = 302
+
+[[redirects]]
+  from = "/editorial/news/*"
+  to = "/editorial/"
+  status = 302
